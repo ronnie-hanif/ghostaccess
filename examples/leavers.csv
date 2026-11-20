@@ -1,0 +1,8 @@
+email,displayName,terminationDate,ticketId,expectedApps
+alice.gone@example.com,Alice Gone,2026-10-15,IT-1001,github;slack
+bob.active@example.com,Bob Active,2026-11-10,IT-1002,github;slack
+carol.owner@example.com,Carol Owner,2026-11-12,IT-1003,github;slack
+dave.keys@example.com,Dave Keys,2026-09-30,IT-1004,github;slack
+erin.missing@example.com,Erin Missing,2026-11-05,IT-1005,github;slack;notion
+frank.dormant@example.com,Frank Dormant,2026-10-02,IT-1006,github;slack
+Heidi.Case@example.com,Heidi Case,2026-11-15,IT-1007,github;slack

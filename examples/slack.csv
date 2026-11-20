@@ -1,0 +1,13 @@
+email,displayName,status,role,isOwner,isAdmin,lastActive,hasApiKeys,oauthGrants,activeSessions
+bob.active@example.com,Bob Active,deactivated,member,false,false,2026-11-10,false,0,0
+carol.owner@example.com,Carol Owner,active,admin,false,true,2026-11-19,false,0,2
+dave.keys@example.com,Dave Keys,deactivated,member,false,false,2026-09-30,false,0,2
+frank.dormant@example.com,Frank Dormant,deactivated,member,false,false,2026-10-02,false,0,3
+heidi.case@example.com,Heidi Case,invited,member,false,false,,false,0,0
+ivan.petrov@example.com,Ivan Petrov,active,admin,false,true,2026-11-19,false,0,1
+judy.chen@example.com,Judy Chen,active,member,false,false,2026-11-19,false,0,1
+ken.watanabe@example.com,Ken Watanabe,active,member,false,false,2026-11-18,false,0,2
+lisa.meyer@example.com,Lisa Meyer,active,member,false,false,2026-11-19,false,0,1
+marco.ruiz@example.com,Marco Ruiz,deactivated,member,false,false,2026-07-22,false,0,0
+nina.sharma@example.com,Nina Sharma,active,member,false,false,2026-11-19,false,0,1
+owen.kim@example.com,Owen Kim,active,member,false,false,2026-11-16,false,0,0
